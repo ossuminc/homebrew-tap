@@ -14,18 +14,18 @@ class Riddlc < Formula
   conflicts_with "riddlc-rc", because: "both install a riddlc binary"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/ossuminc/riddl/releases/download/2.8.6/riddlc-macos-arm64.zip"
-    sha256 "04e1bef60d37ad833f69b218a6d8a38d4930da59d04c5894292d164de75135b4"
+    url "https://github.com/ossuminc/riddl/releases/download/2.9.0/riddlc-macos-arm64.zip"
+    sha256 "66f9b625f23fc5b13d2abd9d35face206c477c58cb6a145cdee4e131fdb6b27a"
     depends_on "libidn2"
     depends_on "openssl@3"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/ossuminc/riddl/releases/download/2.8.6/riddlc-linux-x86_64.zip"
-    sha256 "9230af3ce6642bda59f4a3bcc218de867c0e666eec77a148c2606c8e2657c939"
+    url "https://github.com/ossuminc/riddl/releases/download/2.9.0/riddlc-linux-x86_64.zip"
+    sha256 "41b641298e0cf7350151489232b8287b23270b1a1998eedb12f47943efc9fa06"
     depends_on "libidn2"
     depends_on "openssl@3"
   else
-    url "https://github.com/ossuminc/riddl/releases/download/2.8.6/riddlc.zip"
-    sha256 "b934eeb4104f2af4950d9c7cd424bee123faf1212150f92a899d94914e483aee"
+    url "https://github.com/ossuminc/riddl/releases/download/2.9.0/riddlc.zip"
+    sha256 "92364949859c8d5968987553ed41b96adb50d61dc12067a2e52310adff5fbce9"
     depends_on "openjdk@21"
   end
 
